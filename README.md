@@ -114,7 +114,10 @@ Sales-Data-Cleaning-and-Visualization/
 └── README.md
 ```
 
-*Folder and file names can be adjusted to match your actual repository.*
+<img width="1901" height="897" alt="image" src="https://github.com/user-attachments/assets/a7664f56-0ab3-48ae-ac10-a9d5bdd6bf89" />
+<img width="1896" height="897" alt="image" src="https://github.com/user-attachments/assets/f71dde7f-71f7-4afd-9ea6-662e4481151b" />
+<img width="1887" height="896" alt="image" src="https://github.com/user-attachments/assets/e650dcbd-d9fc-4c90-b904-c3c2db3da2fd" />
+
 
 ## 🚀 How to Run the Project
 
